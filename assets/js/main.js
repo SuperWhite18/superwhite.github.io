@@ -3,7 +3,7 @@
   var themeToggle = document.getElementById('themeToggle');
   var html = document.documentElement;
 
-  var savedTheme = localStorage.getItem('theme') || 'light';
+  var savedTheme = localStorage.getItem('theme') || 'dark';
   html.setAttribute('data-theme', savedTheme);
 
   themeToggle.addEventListener('click', function() {
